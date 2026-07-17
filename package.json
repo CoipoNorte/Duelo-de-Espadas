@@ -1,12 +1,15 @@
 {
-  "name": "react-vite-tailwind",
+  "name": "Duelo-de-Espadas",
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "homepage": "https://coiponorte.github.io/Duelo-de-Espadas/",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "@types/three": "^0.185.1",
@@ -23,6 +26,7 @@
     "@types/react": "19.2.7",
     "@types/react-dom": "19.2.3",
     "@vitejs/plugin-react": "5.1.1",
+    "gh-pages": "^6.3.0",
     "tailwindcss": "4.1.17",
     "typescript": "5.9.3",
     "vite": "7.3.2",
